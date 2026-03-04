@@ -1,0 +1,89 @@
+{
+    "charts": [],
+    "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Hadeeda AI Assistant\",\"level\":4,\"col\":12}},{\"type\":\"card\",\"data\":{\"card_name\":\"HADEEDA User Profile\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"HADEEDA Company Settings\",\"col\":4}},{\"type\":\"card\",\"data\":{\"card_name\":\"HADEEDA Agent Prompt\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"Memory & Logs\",\"level\":4,\"col\":12}},{\"type\":\"card\",\"data\":{\"card_name\":\"HADEEDA Memory Store\",\"col\":6}}]",
+    "creation": "2024-05-20 10:00:00.000000",
+    "custom_blocks": [],
+    "doctype": "Workspace",
+    "for_user": "",
+    "hide_custom": 0,
+    "icon": "h-square",
+    "indicator_color": "green",
+    "is_hidden": 0,
+    "label": "Hadeeda",
+    "links": [
+        {
+            "label": "User Profiles",
+            "link_count": 0,
+            "link_to": "HADEEDA User Profile",
+            "link_type": "DocType",
+            "onboard": 1,
+            "type": "Link"
+        },
+        {
+            "label": "Company Settings",
+            "link_count": 0,
+            "link_to": "HADEEDA Company Settings",
+            "link_type": "DocType",
+            "onboard": 1,
+            "type": "Link"
+        },
+        {
+            "label": "Agent Prompts",
+            "link_count": 0,
+            "link_to": "HADEEDA Agent Prompt",
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Link"
+        },
+        {
+            "label": "Chat History",
+            "link_count": 0,
+            "link_to": "HADEEDA Memory Store",
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Link"
+        }
+    ],
+    "module": "Hadeeda App",
+    "name": "Hadeeda",
+    "public": 1,
+    "roles": [
+        {
+            "role": "System Manager"
+        },
+        {
+            "role": "HADEEDA Admin"
+        },
+        {
+            "role": "HADEEDA User"
+        }
+    ],
+    "sequence_id": 1,
+    "shortcuts": [
+        {
+            "color": "Grey",
+            "doc_view": "List",
+            "label": "My Profile",
+            "link_to": "HADEEDA User Profile",
+            "type": "DocType",
+            "url": ""
+        },
+        {
+            "color": "Green",
+            "doc_view": "List",
+            "label": "Settings",
+            "link_to": "HADEEDA Company Settings",
+            "type": "DocType",
+            "url": ""
+        },
+        {
+            "color": "Blue",
+            "doc_view": "List",
+            "label": "Agent Prompts",
+            "link_to": "HADEEDA Agent Prompt",
+            "type": "DocType",
+            "url": ""
+        }
+    ],
+    "title": "Hadeeda"
+}

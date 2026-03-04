@@ -1,0 +1,121 @@
+{
+    "actions": [],
+    "creation": "2024-05-20 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "user",
+        "full_name",
+        "email",
+        "phone_number",
+        "preferences_section",
+        "preferred_language",
+        "interaction_preference",
+        "cultural_settings",
+        "stats_section",
+        "last_active_session",
+        "total_interactions",
+        "behavioral_pattern"
+    ],
+    "fields": [
+        {
+            "fieldname": "user",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "User",
+            "options": "User",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "full_name",
+            "fieldtype": "Data",
+            "label": "Full Name",
+            "reqd": 1
+        },
+        {
+            "fieldname": "email",
+            "fieldtype": "Data",
+            "label": "Email",
+            "options": "Email"
+        },
+        {
+            "fieldname": "phone_number",
+            "fieldtype": "Data",
+            "label": "Phone Number"
+        },
+        {
+            "fieldname": "preferences_section",
+            "fieldtype": "Section Break",
+            "label": "References"
+        },
+        {
+            "default": "English",
+            "fieldname": "preferred_language",
+            "fieldtype": "Select",
+            "label": "Preferred Language",
+            "options": "English\nAmharic\nOromo\nArabic\nTigrigna"
+        },
+        {
+            "default": "Text",
+            "fieldname": "interaction_preference",
+            "fieldtype": "Select",
+            "label": "Interaction Preference",
+            "options": "Text\nAudio\nVideo"
+        },
+        {
+            "fieldname": "cultural_settings",
+            "fieldtype": "JSON",
+            "label": "Cultural Settings"
+        },
+        {
+            "fieldname": "stats_section",
+            "fieldtype": "Section Break",
+            "label": "Statistics"
+        },
+        {
+            "fieldname": "last_active_session",
+            "fieldtype": "Datetime",
+            "label": "Last Active Session",
+            "read_only": 1
+        },
+        {
+            "default": "0",
+            "fieldname": "total_interactions",
+            "fieldtype": "Int",
+            "label": "Total Interactions",
+            "read_only": 1
+        },
+        {
+            "fieldname": "behavioral_pattern",
+            "fieldtype": "Small Text",
+            "label": "Behavioral Pattern"
+        }
+    ],
+    "issingle": 0,
+    "istable": 0,
+    "module": "Hadeeda App",
+    "name": "HADEEDA User Profile",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        },
+        {
+            "read": 1,
+            "role": "HADEEDA User",
+            "write": 0
+        }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "title_field": "full_name"
+}

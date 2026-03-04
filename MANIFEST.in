@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include hadeeda_app *.css
+recursive-include hadeeda_app *.csv
+recursive-include hadeeda_app *.html
+recursive-include hadeeda_app *.ico
+recursive-include hadeeda_app *.js
+recursive-include hadeeda_app *.json
+recursive-include hadeeda_app *.md
+recursive-include hadeeda_app *.png
+recursive-include hadeeda_app *.py
+recursive-include hadeeda_app *.svg
+recursive-include hadeeda_app *.txt
+recursive-include hadeeda_app *.vue

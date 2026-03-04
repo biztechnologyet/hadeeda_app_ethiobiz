@@ -1,0 +1,149 @@
+{
+    "actions": [],
+    "creation": "2024-05-20 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "company",
+        "branding_section",
+        "branding_theme",
+        "chat_widget_visibility",
+        "default_workspace",
+        "chat_configuration_section",
+        "public_chat_webhook_url",
+        "desk_chat_webhook_url",
+        "chat_title",
+        "chat_welcome_message",
+        "settings_section",
+        "default_language",
+        "working_hours_start",
+        "working_hours_end",
+        "prayer_reminder_enabled",
+        "islamic_guidelines"
+    ],
+    "fields": [
+        {
+            "fieldname": "company",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Company",
+            "options": "Company",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "branding_section",
+            "fieldtype": "Section Break",
+            "label": "Branding & Appearance"
+        },
+        {
+            "fieldname": "branding_theme",
+            "fieldtype": "Attach Image",
+            "label": "Branding Theme Image"
+        },
+        {
+            "default": "1",
+            "fieldname": "chat_widget_visibility",
+            "fieldtype": "Check",
+            "label": "Show Chat Widget"
+        },
+        {
+            "fieldname": "default_workspace",
+            "fieldtype": "Link",
+            "label": "Default Workspace",
+            "options": "Workspace",
+            "description": "Select the Workspace to navigate to when clicking the Hadeeda widget (optional)."
+        },
+        {
+            "fieldname": "chat_configuration_section",
+            "fieldtype": "Section Break",
+            "label": "Chat Configuration"
+        },
+        {
+            "default": "https://ethiobiz.et:8600/webhook/39fa80d3-d433-421a-afc1-fedcb9025c4c/chat",
+            "fieldname": "public_chat_webhook_url",
+            "fieldtype": "Data",
+            "label": "Public Chat Webhook URL (Website)",
+            "reqd": 1,
+            "description": "The n8n webhook URL for non-logged-in users (public website)."
+        },
+        {
+            "default": "https://ethiobiz.et:8600/webhook/39fa80d3-d433-421a-afc1-fedcb9025c4c/chat",
+            "fieldname": "desk_chat_webhook_url",
+            "fieldtype": "Data",
+            "label": "Desk Chat Webhook URL (Logged In)",
+            "reqd": 1,
+            "description": "The n8n webhook URL for logged-in users (Desk/App)."
+        },
+        {
+            "default": "Hadeeda Assistant",
+            "fieldname": "chat_title",
+            "fieldtype": "Data",
+            "label": "Chat Title"
+        },
+        {
+            "default": "Bismillah! How can I assist you today?",
+            "fieldname": "chat_welcome_message",
+            "fieldtype": "Data",
+            "label": "Welcome Message"
+        },
+        {
+            "fieldname": "settings_section",
+            "fieldtype": "Section Break",
+            "label": "Cultural & Operational Settings"
+        },
+        {
+            "default": "English",
+            "fieldname": "default_language",
+            "fieldtype": "Select",
+            "label": "Default Language",
+            "options": "English\nAmharic\nOromo\nArabic\nTigrigna"
+        },
+        {
+            "fieldname": "working_hours_start",
+            "fieldtype": "Time",
+            "label": "Working Hours Start"
+        },
+        {
+            "fieldname": "working_hours_end",
+            "fieldtype": "Time",
+            "label": "Working Hours End"
+        },
+        {
+            "default": "1",
+            "fieldname": "prayer_reminder_enabled",
+            "fieldtype": "Check",
+            "label": "Prayer Reminder Enabled"
+        },
+        {
+            "fieldname": "islamic_guidelines",
+            "fieldtype": "Text Editor",
+            "label": "Islamic Guidelines"
+        }
+    ],
+    "issingle": 0,
+    "istable": 0,
+    "module": "Hadeeda App",
+    "name": "HADEEDA Company Settings",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        },
+        {
+            "read": 1,
+            "role": "HADEEDA Admin",
+            "write": 1
+        }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC"
+}

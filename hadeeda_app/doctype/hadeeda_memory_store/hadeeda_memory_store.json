@@ -1,0 +1,117 @@
+{
+    "actions": [],
+    "creation": "2024-05-20 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "session_id",
+        "timestamp",
+        "user_profile",
+        "company",
+        "interaction_type",
+        "content_section",
+        "input_text",
+        "output_text",
+        "analysis_section",
+        "context_vector",
+        "sentiment_score",
+        "feedback_rating"
+    ],
+    "fields": [
+        {
+            "fieldname": "session_id",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Session ID",
+            "read_only": 1
+        },
+        {
+            "fieldname": "timestamp",
+            "fieldtype": "Datetime",
+            "in_list_view": 1,
+            "label": "Timestamp",
+            "read_only": 1
+        },
+        {
+            "fieldname": "user_profile",
+            "fieldtype": "Link",
+            "label": "User Profile",
+            "options": "HADEEDA User Profile",
+            "read_only": 1
+        },
+        {
+            "fieldname": "company",
+            "fieldtype": "Link",
+            "label": "Company",
+            "options": "Company",
+            "read_only": 1
+        },
+        {
+            "default": "Text",
+            "fieldname": "interaction_type",
+            "fieldtype": "Select",
+            "label": "Interaction Type",
+            "options": "Text\nAudio\nVideo"
+        },
+        {
+            "fieldname": "content_section",
+            "fieldtype": "Section Break",
+            "label": "Content"
+        },
+        {
+            "fieldname": "input_text",
+            "fieldtype": "Text",
+            "label": "Input Text"
+        },
+        {
+            "fieldname": "output_text",
+            "fieldtype": "Text",
+            "label": "Output Text"
+        },
+        {
+            "fieldname": "analysis_section",
+            "fieldtype": "Section Break",
+            "label": "Analysis"
+        },
+        {
+            "fieldname": "context_vector",
+            "fieldtype": "JSON",
+            "label": "Context Vector"
+        },
+        {
+            "fieldname": "sentiment_score",
+            "fieldtype": "Float",
+            "label": "Sentiment Score"
+        },
+        {
+            "fieldname": "feedback_rating",
+            "fieldtype": "Int",
+            "label": "Feedback Rating"
+        }
+    ],
+    "issingle": 0,
+    "istable": 0,
+    "module": "Hadeeda App",
+    "name": "HADEEDA Memory Store",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        },
+        {
+            "read": 1,
+            "role": "HADEEDA Admin",
+            "write": 0
+        }
+    ],
+    "sort_field": "timestamp",
+    "sort_order": "DESC"
+}
